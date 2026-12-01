@@ -1,54 +1,27 @@
 {
   "name": "ARUS",
-  "equity": 2731.74,
+  "equity": 2739.26,
   "initial": 3000.0,
-  "pnl_usd": -268.26,
-  "pnl_pct": -8.94,
-  "cash_usd": 2264.24,
-  "holdings": {
-    "LINKUSDT": 16.76188156,
-    "AVAXUSDT": 24.08164312,
-    "SOLUSDT": 2.2425317
-  },
-  "positions": {
-    "LINK": {
-      "qty": 16.76188156,
-      "avg_cost": 11.371,
-      "since": "2026-09-01T05:17:47.930738+00:00"
-    },
-    "AVAX": {
-      "qty": 24.08164312,
-      "avg_cost": 10.6292,
-      "since": "2026-10-01T06:06:12.600789+00:00"
-    },
-    "SOL": {
-      "qty": 2.2425317,
-      "avg_cost": 95.6835,
-      "since": "2026-11-01T06:20:23.444272+00:00"
-    }
-  },
-  "mode": "AKTIF",
-  "held_assets": [
-    "LINK",
-    "AVAX",
-    "SOL"
-  ],
+  "pnl_usd": -260.74,
+  "pnl_pct": -8.69,
+  "cash_usd": 2739.26,
+  "holdings": {},
+  "positions": {},
+  "mode": "PERTAHANAN",
+  "held_assets": [],
   "allocation_pct": {
-    "LINK": 5.6,
-    "AVAX": 5.6,
-    "SOL": 5.9,
-    "USDT": 82.9
+    "USDT": 100
   },
-  "n_trades": 18,
+  "n_trades": 21,
   "last_trade": {
-    "time": "2026-11-27T08:45:40.265432+00:00",
+    "time": "2026-12-01T16:14:26.445999+00:00",
     "side": "JUAL",
-    "symbol": "LINK",
-    "notional": 55.35,
-    "price": 9.278
+    "symbol": "SOL",
+    "notional": 162.74,
+    "price": 72.57
   },
-  "bar_date": "2026-11-29",
-  "updated_at": "2026-11-30T08:38:55.276639+00:00",
+  "bar_date": "2026-11-30",
+  "updated_at": "2026-12-01T16:14:31.294354+00:00",
   "history": [
     {
       "date": "2026-07-02",
@@ -653,6 +626,10 @@
     {
       "date": "2026-11-29",
       "equity": 2731.74
+    },
+    {
+      "date": "2026-11-30",
+      "equity": 2739.26
     }
   ]
 }
